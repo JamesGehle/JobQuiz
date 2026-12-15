@@ -1,7 +1,7 @@
 # Career Personality Quiz
 
 **Created by:** James Gehle  
-**Copyright:** Copyright (c) 2026 James Gehle. All rights reserved.
+**Copyright:** Copyright © 2026 James Gehle. All rights reserved.
 
 ## Overview
 
@@ -57,4 +57,4 @@ The suggestions are intended as starting points for career exploration. They are
 
 Created by **James Gehle**.
 
-Copyright (c) 2026 James Gehle. All rights reserved.
+Copyright © 2026 James Gehle. All rights reserved.
