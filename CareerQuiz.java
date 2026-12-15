@@ -1,7 +1,7 @@
 /*
  * Career Personality Quiz
  * Created by James Gehle
- * Copyright (c) 2026 James Gehle. All rights reserved.
+ * Copyright © 2026 James Gehle. All rights reserved.
  */
 
 import java.util.Arrays;
@@ -468,7 +468,7 @@ public final class CareerQuiz {
     System.out.println("All quiz content, questions, scoring, and");
     System.out.println("programming are credited to James Gehle.");
     System.out.println();
-    System.out.println("Copyright (c) 2026 James Gehle.");
+    System.out.println("Copyright © 2026 James Gehle.");
     System.out.println("All rights reserved.");
     System.out.println("========================================");
     System.out.println();
